@@ -1,0 +1,9 @@
+(kalau belum ada nodemon dan dotenv)
+npm install --save-dev nodemon
+npm install dotenv
+
+docker-compose up --build
+
+(jalankan perintah dibawah ini kalau sudah build)
+docker exec -it data_kepegawaian_app npx sequelize-cli db:migrate 
+docker exec -it data_kepegawaian_app npx sequelize-cli db:seed:all

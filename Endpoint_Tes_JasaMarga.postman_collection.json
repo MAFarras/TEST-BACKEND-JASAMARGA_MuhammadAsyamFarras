@@ -1,0 +1,242 @@
+{
+	"info": {
+		"_postman_id": "23e9d318-0f94-49d1-9e15-81f8886a8f1d",
+		"name": "Endpoint_Tes_JasaMarga",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "9058857"
+	},
+	"item": [
+		{
+			"name": "Employee",
+			"item": [
+				{
+					"name": "Get_all_employee",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/employees/"
+					},
+					"response": []
+				},
+				{
+					"name": "Get_detail_employee",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/employees/1/detail"
+					},
+					"response": []
+				},
+				{
+					"name": "Create_employee",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 4,\r\n    \"nik\": \"11015\",\r\n    \"name\": \"Susanti\",\r\n    \"is_active\": true,\r\n    \"start_date\": \"2022-12-12\",\r\n    \"end_date\": \"2029-12-12\",\r\n    \"created_by\": \"Admin\",\r\n    \"updated_by\": \"Admin\",\r\n    \"created_at\": \"2026-04-26\",\r\n    \"updated_at\": \"2026-04-26\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/employees/"
+					},
+					"response": []
+				},
+				{
+					"name": "Edit_Employee",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Susanti Kanti\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/employees/4"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete_Employee",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "http://localhost:3000/employees/4"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Profile",
+			"item": [
+				{
+					"name": "Get_all_profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/profiles"
+					},
+					"response": []
+				},
+				{
+					"name": "create_profile",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"id\": 4,\r\n        \"employee_id\": 4,\r\n        \"place_of_birth\": \"Semarang\",\r\n        \"date_of_birth\": \"1996-05-02\",\r\n        \"gender\": \"Perempuan\",\r\n        \"is_married\": false,\r\n        \"prof_pic\": null,\r\n        \"created_by\": null,\r\n        \"updated_by\": null,\r\n        \"created_at\": \"2026-04-26\",\r\n        \"updated_at\": \"2026-04-26\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/profiles"
+					},
+					"response": []
+				},
+				{
+					"name": "edit_profile",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"place_of_birth\": \"Jogjakarta\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/profiles/4"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Education",
+			"item": [
+				{
+					"name": "Get_all_education",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/educations"
+					},
+					"response": []
+				},
+				{
+					"name": "Create_education",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": " {\r\n        \"id\": 4,\r\n        \"employee_id\": 4,\r\n        \"name\": \"Universitas Bhayangkara\",\r\n        \"level\": \"Strata 1\",\r\n        \"description\": \"Sarjana\",\r\n        \"created_by\": \"admin\",\r\n        \"updated_by\": \"admin\",\r\n        \"created_at\": \"2026-04-26\",\r\n        \"updated_at\": \"2026-04-26\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/educations"
+					},
+					"response": []
+				},
+				{
+					"name": "Edit_education",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Universitas Negeri Jakarta\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/educations/4"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Family",
+			"item": [
+				{
+					"name": "Get_all_Family",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/families"
+					},
+					"response": []
+				},
+				{
+					"name": "Create_family",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"id\": 4,\r\n        \"employee_id\": 3,\r\n        \"name\": \"Stephanie\",\r\n        \"identifier\": \"32100594109920006\",\r\n        \"job\": \"Ibu Rumah Tangga\",\r\n        \"place_of_birth\": \"Bangkalan\",\r\n        \"date_of_birth\": \"1996-10-17\",\r\n        \"religion\": \"Katolik\",\r\n        \"is_life\": true,\r\n        \"is_divorced\": false,\r\n        \"relation_status\": \"Istri\",\r\n        \"created_by\": \"admin\",\r\n        \"updated_by\": \"admin\",\r\n        \"created_at\": \"2026-04-26\",\r\n        \"updated_at\": \"2026-04-26\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/families"
+					},
+					"response": []
+				},
+				{
+					"name": "Edit_Family",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"job\": \"Pegawai Swasta\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:3000/families/4"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Report",
+			"item": [
+				{
+					"name": "Report",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:3000/reports/employee-report"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
